@@ -68,7 +68,7 @@
     flex-wrap: wrap;
     gap: clamp(88px, 7vw, 120px);
     align-items: flex-start;
-    justify-content: center;
+    
 }
 
 .key-stats {
@@ -94,7 +94,7 @@
     margin-top: 56px;
 }
 
-@media screen and (max-width: 873px) {
+@media screen and (max-width: 940px) {
     .summary-stats-container {
         justify-content: flex-start;
         gap: 40px;

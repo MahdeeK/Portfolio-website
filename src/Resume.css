@@ -1,0 +1,55 @@
+.tab-wrapper {
+    width: 100%;
+}
+
+.tab {
+    position: sticky;
+    display: flex;
+    justify-content: center;
+}
+
+.tab li {
+    position: relative;
+    padding-inline: 16px;
+    padding-block: 8px;
+    opacity: 60%;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+.tab li.active {
+    opacity: 100%;
+}
+
+.tab-underline {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background-color: #FFFFFF;
+}
+
+.resume-wrapper {
+    max-width: 1000px;
+    margin: 0px auto 64px auto;
+    padding-inline: clamp(16px, 2vw, 32px);
+}
+
+.resume-description-wrapper {
+    margin-block: 32px 24px;
+}
+
+.resume-description-wrapper p {
+    margin-bottom: 0px;
+}
+
+.resume-download-button {
+    display: inline-block;
+    background-color: #FFFFFF;
+    margin-top: 8px;
+    padding-inline: 16px;
+    padding-block: 8px;
+    color: #000000;
+    border-radius: 8px;
+}

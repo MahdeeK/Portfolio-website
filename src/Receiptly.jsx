@@ -1,5 +1,5 @@
-import HeroNav from "./components/HeroNav";
-import Footer from "./components/Footer";
+import HeroNav from "./components/HeroNav.jsx";
+import Footer from "./components/Footer.jsx";
 import { motion } from 'framer-motion';
 import "./Projects.css";
 import PageTransition from './components/PageTransition.jsx';
@@ -26,7 +26,7 @@ const item = {
     }
 };
 
-function ProjectFour() {
+function Receiptly() {
     return (
         <PageTransition>
             <Hero />
@@ -42,7 +42,7 @@ function ProjectFour() {
     )
 }
 
-export default ProjectFour
+export default Receiptly
 
 function Hero() {
     return (

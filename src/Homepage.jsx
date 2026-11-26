@@ -4,6 +4,7 @@ import Footer from './components/Footer.jsx'
 import HeroNav from './components/HeroNav.jsx'
 import WorksItem from './components/Works.jsx'
 import PageTransition from './components/PageTransition.jsx'
+import Spline from '@splinetool/react-spline'
 
 function Homepage() {
   return (
@@ -34,6 +35,7 @@ export default Homepage
 function Hero () {
   return (
     <header className="viewport-content">
+      {/* <Spline scene={`${import.meta.env.BASE_URL}/background-scene.splinecode`} className="hero-video"/> */}
       <video src={`${import.meta.env.BASE_URL}/videos/HeroBackground.mp4`} className="hero-video" autoPlay playsInline loop muted></video>
       <HeroNav />
       <div className="hero-content">
@@ -46,7 +48,7 @@ function Hero () {
           <div className="titles">
             <p>Developer</p>
             <p>Designer</p>
-            <p>Seeking Fall 2026 Internships</p>
+            <p>Analyst</p>
           </div>
         </div>
       </div>
@@ -58,34 +60,41 @@ function Works () {
   const Projects = [
     {
         id: 1,
+        title: "CrowdLess",
+        tags: "UX Research, UI/UX Design, Prototyping",
+        image: `${import.meta.env.BASE_URL}pictures/CrowdLess_Poster.png`,
+        alt: "CrowdLess Project", 
+    },
+    {
+        id: 2,
         title: "BMW Homepage Redesign Concept",
         tags: "UI/UX Design, Front-End Development",
         image: `${import.meta.env.BASE_URL}pictures/bmwhomepagedesign.png`,
         alt: "BMW Project", 
     },
     {
-        id: 2,
+        id: 3,
         title: "Portfolio",
         tags: "UI/UX Design, Front-End Development",
         image: `${import.meta.env.BASE_URL}pictures/aboutpagehero.png`,
         alt: "Portfolio Project",
     },
     {
-        id: 3,
+        id: 4,
         title: "Rocksteady Website Redesign Concept",
         tags: "UI/UX Design",
         image: `${import.meta.env.BASE_URL}pictures/rocksteady.png`,
         alt: "Rocksteady Project",
     },
     {
-        id: 4,
+        id: 5,
         title: "Receiptly",
         tags: "UI/UX Design",
         image: `${import.meta.env.BASE_URL}pictures/receiptlyimage(1).png`,
         alt: "Receiptly Project", 
     },
     {
-        id: 5,
+        id: 6,
         title: "Pokedex",
         tags: "Full-Stack Development",
         image: `${import.meta.env.BASE_URL}pictures/PokedexHomepage.png`,

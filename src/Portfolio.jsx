@@ -1,5 +1,5 @@
-import HeroNav from "./components/HeroNav";
-import Footer from "./components/Footer";
+import HeroNav from "./components/HeroNav.jsx";
+import Footer from "./components/Footer.jsx";
 import { motion } from 'framer-motion';
 import "./Projects.css";
 import PageTransition from './components/PageTransition.jsx';
@@ -26,7 +26,7 @@ const item = {
     }
 };
 
-function ProjectTwo() {
+function Portfolio() {
     return (
         <PageTransition>
             <Hero />
@@ -42,7 +42,7 @@ function ProjectTwo() {
     )
 }
 
-export default ProjectTwo
+export default Portfolio
 
 function Hero() {
     return (

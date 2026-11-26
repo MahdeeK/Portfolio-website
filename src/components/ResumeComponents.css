@@ -1,0 +1,60 @@
+.resume-section-wrapper {
+    margin-bottom: 24px;
+}
+
+.resume-item-wrapper {
+    margin-bottom: 16px;
+}
+
+.resume-paragraph {
+    margin: 0;
+}
+
+.resume-divider {
+    margin-block: 8px 16px;
+}
+
+.resume-header {
+    font-size: clamp(16px, 3vw, 20px);
+    font-weight: 500;
+    letter-spacing: 0.4px;
+}
+
+.resume-subheading-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding-bottom: 8px;
+}
+
+.resume-subheading {
+    display: flex;
+    justify-content: space-between;
+}
+
+.italicized {
+    font-style: italic;
+}
+
+.skills-paragraph {
+    margin-block: 0px 8px;
+}
+
+.mobile-subheading {
+    display: none;
+}
+
+@media screen and (max-width: 800px) {
+    .mobile-subheading {
+        display: flex;
+    }
+
+    .desktop-subheading {
+        display: none;
+    }
+
+    .resume-subheading {
+        flex-direction: column;
+        gap: 4px;
+    }
+}

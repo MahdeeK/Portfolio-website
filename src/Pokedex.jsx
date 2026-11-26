@@ -1,5 +1,5 @@
-import HeroNav from "./components/HeroNav";
-import Footer from "./components/Footer";
+import HeroNav from "./components/HeroNav.jsx";
+import Footer from "./components/Footer.jsx";
 import { motion } from 'framer-motion';
 import "./Projects.css";
 import PageTransition from './components/PageTransition.jsx';
@@ -26,7 +26,7 @@ const item = {
     }
 };
 
-function ProjectFive() {
+function Pokedex() {
     return (
         <PageTransition>
             <Hero />
@@ -41,7 +41,7 @@ function ProjectFive() {
     )
 }
 
-export default ProjectFive
+export default Pokedex
 
 function Hero() {
     return (
