@@ -113,11 +113,16 @@
     margin-bottom: clamp(72px, 7vw, 132px);
 }
 
+.works-section > a {
+    pointer-events: none;
+}
+
 .work-item {
     width: 64%;
     height: auto;
     background-color: #000000;
     border-radius: clamp(8px, 3vw, 16px);
+    pointer-events: auto;
 }
 
 /* .work-image-container {
